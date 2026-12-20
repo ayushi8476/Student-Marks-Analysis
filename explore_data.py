@@ -7,33 +7,33 @@ df=pd.read_csv("student_score.csv")
 print(df)
 
 #display first 5 record
-print("/n FIRST FIVE")
+print("\n FIRST FIVE")
 print(df.head())
 
 #display dataset information
-print("/nDATASET INFORMATION")
-print(df.info()) 
+print("\nDATASET INFORMATION")
+print(df.info()) #data type of dataset
 
 #Display number of rows and columns
-print("/nDATASET SHAPE")
+print("\nDATASET SHAPE")
 print(df.shape)  
 
 #All the column names
-print("/nCOLUMN NAMES")
+print("\nCOLUMN NAMES")
 print(df.columns.tolist())
 
 # Checks missing values
-print("/nMISSING VALUES")
+print("\nMISSING VALUES")
 print(df.isnull().sum()) 
 
 #Checks the duplicate values
-print("/nDUPLICATE RECORDS")
+print("\nDUPLICATE RECORDS")
 print(df.duplicated().sum()) 
 
 #Checks data types 
-print("/nDATA TYPES")
+print("\nDATA TYPES")
 print(df.dtypes) 
 
 #Statisitcal summary
-print("/nSTATISTICAL SUMMARY")
-print(df.describe()) 
+print("\nSTATISTICAL SUMMARY")
+print(df.describe()) #numeric value
